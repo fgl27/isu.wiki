@@ -1,1 +1,18 @@
-Welcome to the isu wiki!
+# iSu
+
+A simple app to hide SU and pass safety net verification, today it works only on SU binary of CM base ROM's
+
+![isu_Main_Screenshot](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/main.png)
+![isu_Test_Screenshot](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/test.png)
+
+## Download
+
+ [Download APK](https://www.androidfilehost.com/?w=files&flid=120360)
+
+## Changelog
+
+ [iSu Changelog](https://github.com/bhb27/isu/wiki/Changelog)
+
+## XDA
+
+ [XDA support forum](http://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348)
