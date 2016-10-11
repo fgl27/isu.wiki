@@ -7,7 +7,7 @@ A simple app to hide SU and pass safety net verification, today it works only on
 
 ## Download
 
- [Download APK](https://www.androidfilehost.com/?w=files&flid=120360)
+ [Download Link](https://www.androidfilehost.com/?w=files&flid=120360)
 
 ## Changelog
 
