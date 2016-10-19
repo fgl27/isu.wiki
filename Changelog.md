@@ -1,4 +1,9 @@
+iSu 1.3
 ====================
+* Oct/19/2016
+* Change boot startup of SU, start it in the kernel to make shore ROOT is active to any app after boot
+* Add a selinux switch, it will auto set selinux to enforcing if SU is disable (this is need to some Root blocker apps)
+* General app improves.
 
 iSu 1.2
 ====================
