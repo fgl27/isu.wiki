@@ -1,3 +1,9 @@
+iSu 1.4
+====================
+* Nov/03/2016
+* Update the app fo Nougat
+* Be aware the reboot support may be not be 100% I only test on a wip Nougat CM base ROM
+
 iSu 1.3
 ====================
 * Oct/19/2016
