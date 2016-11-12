@@ -1,3 +1,13 @@
+iSu 1.5
+====================
+* Nov/12/2016
+* Improve kernel support
+* Downloads add two kernel support one with selinux after boot in Permissive and other with Enforcing just check the zip name and check your device in settings > About a phone SELinux Status, this is need as some CM ROM RUN with selinux in Permissive
+* Improve app SU tools
+* Add in app selinux patch to prevent selinux prevent app from activate SU after it have be deactivate by the app, really important at this N CM14.1 moment were selinux is blocking everything
+* Translations add PT-PT and PT-BR translation
+* General updates
+
 iSu 1.4
 ====================
 * Nov/03/2016
