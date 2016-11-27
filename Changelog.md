@@ -1,3 +1,9 @@
+iSu 1.6
+====================
+* Nov/27/2016
+* Improve kernel support add latest changes of [Anykernel2](https://github.com/osm0sis/AnyKernel2/commits/master)(if trying this on a Pixel device contact me on the XDA thread there is a new support for Pixel but is untested and disable by default)
+* Improve overall app function prevent warning and error and possible app crash
+
 iSu 1.5
 ====================
 * Nov/12/2016
