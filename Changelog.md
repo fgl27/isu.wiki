@@ -1,3 +1,12 @@
+iSu 1.7
+====================
+* Nov/27/2016
+* Add a cmdline patch for safety net pass, is on a separated .zip on download folder (Google is using kernel and bootloader arguments to determined that the user modify the SW and them prevent them from passing as safe, this add extra safe arguments to cmline and help to achieve the pass)
+* General app improves
+* Update string and translations
+* Improve kernel support add latest changes of [Anykernel2](https://github.com/osm0sis/AnyKernel2/commits/master)
+* Improve overall app function prevent warning and error and possible app crash and or malfunction
+
 iSu 1.6
 ====================
 * Nov/27/2016
