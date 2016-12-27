@@ -1,3 +1,10 @@
+iSu 1.8
+====================
+* Dec/27/2016
+* Add a app monitor to Activate or Deactivate SU when the chosen app starts
+* General app improves
+* Update string and translations
+
 iSu 1.7
 ====================
 * Dec/26/2016
