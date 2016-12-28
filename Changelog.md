@@ -1,3 +1,10 @@
+iSu 1.9
+====================
+* Dec/28/2016
+* Improve app monitor it was not counting for a situation were SU is off but selinux is not on, and is need selinux to be on when running safety net only app
+* General app performance improves
+* Update string and translations
+
 iSu 1.8
 ====================
 * Dec/27/2016
