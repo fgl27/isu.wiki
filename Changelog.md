@@ -1,3 +1,10 @@
+iSu 2.0
+====================
+* Dec/28/2016
+* Add a selinux Switch to app monitor
+* Add support for LG2 and LG3 for the zips kernel_support and cmdline_patch
+* General app performance improves
+
 iSu 1.9
 ====================
 * Dec/28/2016
