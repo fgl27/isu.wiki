@@ -1,3 +1,9 @@
+iSu 2.1
+====================
+* Jan/04/2017
+* Prevent app crash in the situation were SU is unavailable.
+* Minor app performance improves
+
 iSu 2.0
 ====================
 * Dec/28/2016
