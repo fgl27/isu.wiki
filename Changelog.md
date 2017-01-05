@@ -1,3 +1,10 @@
+iSu 2.2
+====================
+* Jan/05/2017
+* In app reboot support for Nougat (7.1.1 only) AKA cm-14.1
+* Translation improves
+* General app performance improves
+
 iSu 2.1
 ====================
 * Jan/04/2017
