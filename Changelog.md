@@ -1,3 +1,11 @@
+iSu 2.3
+====================
+* Jan/08/2017
+* Minor color matching improve
+* Descriptions and Translation improves
+* Single Toast warning (SU/SELinux) when auto activate or deactivate SU
+* Minor app performance improves
+
 iSu 2.2
 ====================
 * Jan/05/2017
