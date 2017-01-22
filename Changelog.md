@@ -1,3 +1,9 @@
+iSu 2.4
+====================
+* Jan/22/2017
+* Looks improves
+* Performance improves
+
 iSu 2.3
 ====================
 * Jan/08/2017
