@@ -1,3 +1,11 @@
+iSu 2.5
+====================
+* Jan/26/2017
+* Looks improves
+* Performance improves
+* Add a notification when SU is deactivated, it is persistent will only go away if clicked on "YES" or "DISMISS" or SU is reactivated, this way user can dismiss any other notification using the "clear" notification and the iSu will be there until proper action is take
+* Strings and translations improves
+
 iSu 2.4
 ====================
 * Jan/22/2017
