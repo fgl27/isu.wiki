@@ -5,7 +5,7 @@ iSu 2.6
 * Performance improves
 * Add widgets to control SU and SELinux
 * Strings and translations improves
-* Add SK (Slovakian) translations, thanks to @ja-som
+* Add SK (Slovakian) translations, thanks to [@ja-som](https://github.com/ja-som)
 
 iSu 2.5
 ====================
