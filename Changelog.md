@@ -1,3 +1,12 @@
+iSu 2.6
+====================
+* Jan/26/2017
+* Looks improves
+* Performance improves
+* Add widgets to control SU and SELinux
+* Strings and translations improves
+* Add SK (Slovakian) translations, thanks to @ja-som
+
 iSu 2.5
 ====================
 * Jan/26/2017
