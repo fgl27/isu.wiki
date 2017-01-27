@@ -1,7 +1,7 @@
 iSu 2.7
 ====================
 * Jan/27/2017
-* Fix widget SU button (simulated same behavior of main SU switch, if SU is deactivate and SELinux is in Permissive force it to Enforcing as is need to pass safety net and none ROOT app)
+* Fix widget SU button (simulated same behavior of main SU switch, if SU is deactivate and SELinux is in Permissive force it to Enforcing as is need to pass safety net and none ROOT app) Prevent safety pass fail
 
 iSu 2.6
 ====================
