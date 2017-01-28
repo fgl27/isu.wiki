@@ -1,3 +1,10 @@
+iSu 2.8
+====================
+* Jan/28/2017
+* Prevent widget from working on unsupported SU version
+* Add Color to SU and Selinux status base on the colors of safety net helper, green (position to pass safety net) and red, the app is not testing for safety net pass is just display colors to help.
+* Performance improves
+
 iSu 2.7
 ====================
 * Jan/27/2017
