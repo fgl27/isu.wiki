@@ -1,3 +1,11 @@
+iSu 2.9
+====================
+* Jan/29/2017
+* Add Quick tiles (Only for Nougat), SU (deactivate and activate SU), iSu open the app
+* Add one button widget
+* Rework the "Activate SELinux whn SU is activated" Switch, now this swith is universal it will set selinux to the option chosen in all situation were SU is activated by notification, widgetd, app monitor, Quick tile or main SU (Activate or deactivate SU) switch all situations.
+* General app improves
+
 iSu 2.8
 ====================
 * Jan/28/2017
