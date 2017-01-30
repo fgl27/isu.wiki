@@ -1,3 +1,11 @@
+iSu 3.0
+====================
+* Jan/30/2017
+* Add a background check for Android Pay, if it is running kill the app before deactivate SU to avoid a negative from the app when trying to make a payment, thanks to [@kopitalk](https://forum.xda-developers.com/member.php?u=4476875)
+* Disable Pokemon Go Toast.
+* Update SK translation , thanks to [@ja-som](https://github.com/ja-som)
+* General app improves
+
 iSu 2.9
 ====================
 * Jan/29/2017
