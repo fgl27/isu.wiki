@@ -1,6 +1,6 @@
 iSu 3.1
 ====================
-* Feb/04/2017
+* Feb/05/2017
 * Add greek translations, thanks to [@gsarris](https://github.com/gsarris)
 * General app improves
 
