@@ -2,7 +2,7 @@ iSu 3.2
 ====================
 * Feb/12/2017
 * Drop KK and under support, the app doesn't really work on that old OS
-* Update all the .zip's, add support for lzma ramdisk some CM/LOS device are using it, and latest changes from Anykernel2
+* Update and improve all the .zip's, add support for lzma ramdisk some CM/LOS device are using it, and latest changes from Anykernel2
 * General app improves
 
 iSu 3.1
