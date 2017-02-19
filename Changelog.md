@@ -1,3 +1,9 @@
+iSu 3.3
+====================
+* Feb/19/2017
+* Add a android debugging switch, some devices need it to be disable to pass safety net
+* General app improves
+
 iSu 3.2
 ====================
 * Feb/12/2017
