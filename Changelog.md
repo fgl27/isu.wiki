@@ -2,7 +2,7 @@ iSu 3.4
 ====================
 * Feb/27/2017
 * Add a Auto restart SU option to App monitor
-* Add a switch to disable SU changes Toasts
+* Add a switch to disable SU changes Toasts (No toast warning when SU state changes)
 * Add a switch to control SELinux when SU is deactivated
 * General app improves
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page33#post71212863)
