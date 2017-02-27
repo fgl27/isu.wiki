@@ -5,7 +5,7 @@ iSu 3.4
 * Add a switch to disable SU changes Toasts
 * Add a switch to control SELinux when SU is deactivated
 * General app improves
-* [XDA Post](htttp:)
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page33#post71212863)
 
 iSu 3.3
 ====================
