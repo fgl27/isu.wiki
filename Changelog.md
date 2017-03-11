@@ -1,3 +1,13 @@
+iSu 3.5
+====================
+* March/11/2017
+* Update SK translation , thanks to [@ja-som](https://github.com/ja-som)
+* Latest Anykernel changes update all the zips, no need to update unless you had a problem in the past.
+* Improve SU version recognition, prevent from trying making changes on PHH SU as it is not supported
+* Improve init reboot support on Nougat, some ROM use CM-SU but use a different init process adapt the app to that
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page35#post71381096)
+
 iSu 3.4
 ====================
 * Feb/27/2017
