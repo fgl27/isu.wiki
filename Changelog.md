@@ -1,3 +1,11 @@
+iSu 3.6
+====================
+* March/22/2017
+* Update SK translation , thanks to [@ja-som](https://github.com/ja-som)
+* Add a Prop section, this section allow the user to change ro.props (ro = read only, but not really thanks to magisk developers) those props may be used by safety net or some payment or none root app to prevent the use, setting the prop to a "green" state will help with the pass.
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page43#post71540308)
+
 iSu 3.5
 ====================
 * March/11/2017
