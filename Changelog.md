@@ -1,7 +1,7 @@
 iSu 3.7
 ====================
 * March/25/2017
-* Allow to force set Unknown props, and have the prop section working with any SU binary (untested by me with SU other then CM-SU), this allows anyone on any device to force a prop that is unknown to a "gree" may or may not help with old devices that fail in CTS.
+* Allow to force set Unknown props, and have the prop section working with any SU binary (untested by me with SU other then CM-SU), this allows anyone on any device to force a prop that is unknown to a "green" state may or may not help with old devices that fail in CTS.
 * General app performance improves
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page45#post71582311)
 
