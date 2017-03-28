@@ -1,3 +1,11 @@
+iSu 3.8
+====================
+* March/28/2017
+* Update SK translation , thanks to [@ja-som](https://github.com/ja-som)
+* Fix the use of the app with others SU version other then cm-su, for all section minus the "Activate or deactivate Su" one.
+* General app performance improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/post71622748)
+
 iSu 3.7
 ====================
 * March/25/2017
