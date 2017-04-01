@@ -1,3 +1,9 @@
+iSu 3.9_Beta
+====================
+* April/01/2017
+*  Entire new app interface, same functions + extras functionality.
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page50#post71681690)
+
 iSu 3.8
 ====================
 * March/28/2017
