@@ -1,7 +1,15 @@
-iSu 3.9_Beta
+iSu 3.9_Beta_2
+====================
+* April/02/2017
+* Monitor: add a don't care options
+* Props: add build fingerprint patch
+* General app Improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page52#post71699482)
+
+iSu 3.9_Beta_1
 ====================
 * April/01/2017
-*  Entire new app interface, same functions + extras functionality.
+* Entire new app interface, same functions + extras functionality.
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page50#post71681690)
 
 iSu 3.8
