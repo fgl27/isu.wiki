@@ -1,3 +1,11 @@
+iSu 3.9_Beta_3
+====================
+* April/04/2017
+* Props: add editor for any ro.prop + general improves
+* Checks: add a Logger tools
+* General app Improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page53#post71721891)
+
 iSu 3.9_Beta_2
 ====================
 * April/02/2017
