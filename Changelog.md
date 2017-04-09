@@ -1,3 +1,15 @@
+iSu 4.0
+====================
+* April/09/2017
+* Entire new app interface, same functions + extras functionality.
+* Checks: add a Safety Net test
+* Checks: add a Logger tools
+* Props: add editor for any ro.prop + general improves to props section
+* Monitor: add a don't care options + improves to App Monitor
+* Strings: Add Polish translations by [XDA @pantinPL](https://forum.xda-developers.com/member.php?u=6815027)
+* Strings: Add German translations by [XDA @135Shadowsoul](https://forum.xda-developers.com/member.php?u=5300075) and [XDA @meiser](https://forum.xda-developers.com/member.php?u=3150073)
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page58#post71796686)
+
 iSu 3.9_Beta_3
 ====================
 * April/04/2017
