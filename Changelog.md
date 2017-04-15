@@ -1,3 +1,11 @@
+iSu 4.1
+====================
+* April/15/2017
+* Make the app work on new SF that decide to block iSu way to make LOS/CM ROM fully safe (for a selected moment only, but it makes it really safe)
+* General app improves
+* Strings: Add German translations by [XDA @meiser](https://forum.xda-developers.com/member.php?u=3150073)
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page65#post71876765)
+
 iSu 4.0
 ====================
 * April/09/2017
