@@ -1,9 +1,19 @@
+iSu 4.2
+====================
+* April/18/2017
+* Update Kernel_reboot support
+* Improve Reboot support in case it fail re-flash cm-su and after the device bootup whit su share iSu log on the thread
+* Improve log section output
+* General app improves
+* Update German translations and improves by [XDA @meiser](https://forum.xda-developers.com/member.php?u=3150073)
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page69#post71918293)
+
 iSu 4.1
 ====================
 * April/15/2017
 * Make the app work on new SF that decide to block iSu. Way? iSu only makes LOS/CM ROM fully safe (for a selected moment only, but it makes it really safe)
 * General app improves
-* Strings: Add German translations by [XDA @meiser](https://forum.xda-developers.com/member.php?u=3150073)
+* Strings: Update German translations by [XDA @meiser](https://forum.xda-developers.com/member.php?u=3150073)
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page65#post71876765)
 
 iSu 4.0
