@@ -1,3 +1,13 @@
+iSu 4.3
+====================
+* April/22/2017
+* Prosp: Add warnings when ro.build.fingerprint may me unauthentic.
+* Prosp: Improves set all to known value.
+* App: add a round icon
+* Settings: add option to force language to English 
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page72#post71978201)
+
 iSu 4.2
 ====================
 * April/18/2017
