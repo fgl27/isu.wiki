@@ -1,3 +1,9 @@
+iSu 4.4
+====================
+* April/23/2017
+* Fix app looks in Marshmallow and Lollipop
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page72#post71994035)
+
 iSu 4.3
 ====================
 * April/22/2017
