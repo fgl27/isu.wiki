@@ -1,3 +1,11 @@
+iSu 4.5
+====================
+* April/28/2017
+* Add Tasker support to controls
+* Strings: Update Polish translations by [XDA @pantinPL](https://forum.xda-developers.com/member.php?u=6815027)
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page75#post72077064)
+
 iSu 4.4
 ====================
 * April/23/2017
