@@ -1,3 +1,5 @@
+![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
+
 iSu 4.5
 ====================
 * April/28/2017
