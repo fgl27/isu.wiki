@@ -1,5 +1,14 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 4.6
+====================
+* May/16/2017
+* Monitor add a monitor delay, to delay monitor changes right after SU has be changed by some another tool, the time is customized in settings.
+* Monitor add a warning when accessibility service is disabled.
+* Checks improve logs output
+* General app performance improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page78#post72302452)
+
 iSu 4.5
 ====================
 * April/28/2017
