@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 4.7
+====================
+* May/22/2017
+* App monitor performance improves
+* General app performance improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page79#post72388548)
+
 iSu 4.6
 ====================
 * May/16/2017
