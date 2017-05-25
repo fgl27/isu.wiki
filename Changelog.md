@@ -5,7 +5,7 @@ iSu 4.8
 * May/25/2017
 * Fix reboot support for Nougat.
 * Fix apply on boot of props
-* Strings: Updated polish translation (by @ xda pantinPL)
+* Strings: Updated polish translation by [XDA @pantinPL](https://forum.xda-developers.com/member.php?u=6815027)
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page80#post72425932)
 
 iSu 4.7
