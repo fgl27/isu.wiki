@@ -1,5 +1,14 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 4.9
+====================
+* May/28/2017
+* SU Tile Fix display of SU state after changes
+* Props add ro.boot.warranty_bit to known props
+* Checks add Controls state to Safety net test fail
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page81#post72460895)
+
 iSu 4.8
 ====================
 * May/25/2017
