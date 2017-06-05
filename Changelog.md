@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 5.0
+====================
+* June/05/2017
+* Fix x86 architecture support, thanks [XDA @zv0n](https://forum.xda-developers.com/member.php?u=8318287) for testing
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page82#post72558048)
+
 iSu 4.9
 ====================
 * May/28/2017
