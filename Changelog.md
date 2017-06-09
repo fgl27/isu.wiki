@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 5.1
+====================
+* June/09/2017
+* Update safety net check
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page82#post72614078)
+
 iSu 5.0
 ====================
 * June/05/2017
