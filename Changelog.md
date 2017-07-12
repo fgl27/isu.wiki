@@ -5,7 +5,7 @@ iSu 5.2
 * July/12/2017
 * Appropriately patch ro.debuggable to run SU and adb with ro.debuggable=0
 * General app improves
-* Please some x86 device owner let me know on the thread if the app is working OK or not.
+* Please some x86 device owner let me know on the thread if the latest app is working OK or not.
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page86#post73001755)
 
 iSu 5.1
