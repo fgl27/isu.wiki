@@ -1,5 +1,13 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 5.4
+====================
+* July/18/2017
+* Fix remaining bugs when ro.debuggable is set to 0 (For those running Lineage OS ROM please re flash addonSU after install latest version of the app, [Click here to download page of addonSU](https://download.lineageos.org/extras) this doesn't apply for those running A los Base OS like ResurrectionRemix or similar)
+* Fix app crash when trying to log without SU access.
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page89#post73129516)
+
 iSu 5.3
 ====================
 * July/18/2017
