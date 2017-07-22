@@ -2,7 +2,7 @@
 
 iSu 5.4
 ====================
-* July/18/2017
+* July/22/2017
 * Fix remaining bugs when ro.debuggable is set to 0 (For those running Lineage OS ROM please re flash addonSU after install latest version of the app, [Click here to download page of addonSU](https://download.lineageos.org/extras) this doesn't apply for those running A los Base OS like ResurrectionRemix or similar)
 * Fix app crash when trying to log without SU access.
 * General app improves
