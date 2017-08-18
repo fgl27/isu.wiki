@@ -3,7 +3,7 @@
 iSu 5.6
 ====================
 * August/18/2017
-* Prevent boot_loop on secondary ROM on MUltiROM (the app doesn't work on the secondary ROM also you wont be able to pass safety net, limitations on how MultiROM works, may be fixable or not will try on the future)
+* Prevent boot_loop on secondary ROM on MUltiROM (the app doesn't work on the secondary ROM also, you won't be able to pass safety net, limitations on how MultiROM works, may be fixable or not, will try on the future)
 * General app improves
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page94#post73447712)
 
