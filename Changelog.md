@@ -1,5 +1,14 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 5.7
+====================
+* August/22/2017
+* Monitor: Rework monitor tab, improve descriptions, keep the accessibility access on all the time informing if is on or off
+* Monitor: Add a option to Automatic Re-Deactivate SU reversed function of existing one, the reason I implemented the Re-activate on the first place was because none SU app are very slow to detect SU when they start on the opposed side SU app are very fast to request SU, so iSu may not be fast enough to make the changes before the app request SU access. But as today many app may be running on the background and this tool may be very useful.
+* Automatic Re-Deactivate SU only start working after 90 seconds of boot has be completed, allowing any app that need SU after boot to use it before monitor start automatic deactivating it.
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page94#post73447712)
+
 iSu 5.6
 ====================
 * August/18/2017
