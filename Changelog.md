@@ -1,5 +1,13 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 5.8
+====================
+* August/29/2017
+* Update About to included dependencies used by the app.
+* Controls: add a fake enforce SELinux function, for devices that have problem with SELinux enforced, only works with devices that don't have a broke SELinux AKA SELinux can be set to enforcing.
+* Performance improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/post73586967)
+
 iSu 5.7
 ====================
 * August/22/2017
@@ -7,7 +15,7 @@ iSu 5.7
 * Monitor: Add a option to Automatic Re-Deactivate SU reversed function of existing one, the reason I implemented the Re-activate on the first place was because none SU app are very slow to detect SU when they start on the opposed side SU app are very fast to request SU, so iSu may not be fast enough to make the changes before the app request SU access. But as today many app may be running on the background and this tool may be very useful.
 * Automatic Re-Deactivate SU only start working after 90 seconds of boot has be completed, allowing any app that need SU after boot to use it before monitor start automatic deactivating it and only re-activate if a SU app is opened.
 * General app improves
-* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page94#post73447712)
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/post73501126)
 
 iSu 5.6
 ====================
