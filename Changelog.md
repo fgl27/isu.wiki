@@ -1,5 +1,16 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 5.9
+====================
+* September/01/2017
+* General app looks improves, cleanup some not needed descriptions and title.
+* Improve Safety net logging
+* Check: add a safety net fail reason
+* Check: add a Help link that goes to XDA support forum
+* Props: Make tabs simpler, add extra info for the props in known props list
+* Update XDA OP for how to use and safety net pass
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page97#post73628374)
+
 iSu 5.8
 ====================
 * August/29/2017
