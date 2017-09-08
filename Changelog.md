@@ -1,5 +1,15 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.0
+====================
+* September/08/2017
+* Add a option to hide the app from apps that may prevent access base on iSu be installed, not needed for safety net
+* Controls: add ADB ROOT service control
+* Add a safety net fail reason for ADB Root service
+* Update Marshmallow/Lollipop reboot support zip
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page98#post73721003)
+
 iSu 5.9
 ====================
 * September/01/2017
