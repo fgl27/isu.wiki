@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.1
+====================
+* September/11/2017
+* Checks: Fix app crashing when hide tool is uses
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page100#post73757704)
+
 iSu 6.0
 ====================
 * September/08/2017
