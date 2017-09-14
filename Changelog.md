@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.2
+====================
+* September/14/2017
+* Checks: Fix app random crashes when trying to hide iSu
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page101#post73794622)
+
 iSu 6.1
 ====================
 * September/11/2017
