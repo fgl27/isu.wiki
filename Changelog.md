@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.3
+====================
+* September/21/2017
+* Kernel_zip add support to Mediatek arm devices
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page102#post73880538)
+
 iSu 6.2
 ====================
 * September/14/2017
