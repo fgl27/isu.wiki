@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.5
+====================
+* February/14/2018
+* Prevent crashes on Oreo
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page104#post75567795)
+
 iSu 6.4
 ====================
 * October/27/2017
