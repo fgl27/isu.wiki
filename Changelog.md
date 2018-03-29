@@ -1,5 +1,13 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.6
+====================
+* March/29/2018
+* Change "Hide" title to "Unhide" when the app is hided
+* Prevent the momentary loss of SU access when hiding the app with SU deactivated
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page105#post76061425)
+
 iSu 6.5
 ====================
 * February/14/2018
