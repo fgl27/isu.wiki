@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.7
+====================
+* April/22/2018
+* Improve app logs tools
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page105#post76309350)
+
 iSu 6.6
 ====================
 * March/29/2018
