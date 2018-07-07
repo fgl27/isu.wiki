@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.8
+====================
+* July/07/2018
+* Update the reboot support to support all Oreo devices
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page108#post77010673)
+
 iSu 6.7
 ====================
 * April/22/2018
