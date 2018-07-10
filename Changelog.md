@@ -1,5 +1,13 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 6.9
+====================
+* July/07/2018
+* Prevent internet failure from safety net check
+* Improve Tiles
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page108#post77035605)
+
 iSu 6.8
 ====================
 * July/07/2018
