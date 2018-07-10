@@ -2,7 +2,7 @@
 
 iSu 6.9
 ====================
-* July/07/2018
+* July/09/2018
 * Prevent internet failure from safety net check
 * Improve Tiles
 * General app improves
