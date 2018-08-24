@@ -3,7 +3,7 @@
 iSu 7.0
 ====================
 * August/24/2018
-* Add a in device safety  check, if the device pass this safety check must pass safety net if not report on the xda forum thread
+* Add a in app safety check, if the device pass this safety check must pass safety net if not report on the xda forum thread
 * Fix notification on Oreo
 * General app improves
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page110#post77430337)
