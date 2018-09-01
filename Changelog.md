@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 7.1
+====================
+* September/01/2018
+* Update Tasker Controls check the dialog for new commands
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page110#post77501926)
+
 iSu 7.0
 ====================
 * August/24/2018
