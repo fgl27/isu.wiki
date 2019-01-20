@@ -3,7 +3,7 @@
 iSu 7.3
 ====================
 * January/19/2019
-* Update to make the app properly work on android Pie
+* Updates to make the app to properly work on android Pie
 * General app improves
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/post78714266)
 
