@@ -1,5 +1,13 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 7.4
+====================
+* January/27/2019
+* Fix the "Fake enforce SELinux" switch
+* Fix setting all props to known safe state
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page113#post78774710)
+
 iSu 7.3
 ====================
 * January/19/2019
