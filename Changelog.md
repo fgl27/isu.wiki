@@ -1,5 +1,12 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 7.5
+====================
+* January/27/2019
+* Fix starting the app using the tile on Pie
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page113#post79015738)
+
 iSu 7.4
 ====================
 * January/27/2019
