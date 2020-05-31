@@ -1,5 +1,11 @@
 ![iSu Logo](https://raw.githubusercontent.com/bhb27/isu/master/screenshots/icon.png)
 
+iSu 7.6
+====================
+* May/31/2020
+* Support for Android 10 even though there is no Lineage SU on Android 10 (check XDA thread to know way this is a thing)
+* General app improves
+* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page115#post82707961)
 
 iSu 7.5
 ====================
@@ -7,13 +13,6 @@ iSu 7.5
 * Fix starting the app using the tile on Pie
 * General app improves
 * [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page113#post79015738)
-
-iSu 7.6
-====================
-* May/31/2020
-* Support for Android 10 even though there is no Lineage SU on Android 10 (check XDA thread to know way this is a thing)
-* General app improves
-* [XDA Post](https://forum.xda-developers.com/android/apps-games/isu-simple-app-to-deactivate-activate-t3478348/page115#post82707961)
 
 iSu 7.4
 ====================
